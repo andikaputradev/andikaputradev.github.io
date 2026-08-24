@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "id.web.lenterabali.game",
+    "sha256_cert_fingerprints": [
+      "8D:A4:8E:CD:40:D7:9A:9D:00:B3:D3:15:2E:CA:4D:36:86:5B:8A:04:8E:FF:D5:E2:DD:53:80:20:28:4B:A5:E2"
+    ]
+  }
+}]
